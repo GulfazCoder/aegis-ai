@@ -1,0 +1,10 @@
+[package]
+name = "aegis-agent-windows"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aegis-device-protocol = { path = "../../crates/aegis-device-protocol" }
+chrono.workspace = true
+serde_json.workspace = true
+uuid.workspace = true

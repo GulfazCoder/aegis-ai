@@ -1,0 +1,49 @@
+openapi: 3.1.0
+info:
+  title: Aegis AI Gateway API
+  version: "1.0.0"
+  description: Versioned REST API for Aegis AI (M1 baseline).
+servers:
+  - url: http://127.0.0.1:8080/api/v1
+paths:
+  /auth/login:
+    post:
+      summary: Authenticate single-user session using local bootstrap secret
+      responses:
+        "200":
+          description: Session token issued
+        "401":
+          description: Invalid credentials
+  /auth/refresh:
+    post:
+      summary: Rotate and refresh an active session token
+      responses:
+        "200":
+          description: New session token issued
+        "401":
+          description: Invalid or expired session
+  /auth/logout:
+    post:
+      summary: Revoke the current session
+      responses:
+        "204":
+          description: Session revoked
+  /me:
+    get:
+      summary: Read authenticated user profile
+      responses:
+        "200":
+          description: Current user info
+        "401":
+          description: Authentication required
+  /messages:
+    get:
+      summary: List paginated conversation messages for the active session
+      responses:
+        "200":
+          description: Ordered messages
+    post:
+      summary: Persist a conversation message
+      responses:
+        "201":
+          description: Message created

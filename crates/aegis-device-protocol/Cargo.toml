@@ -1,0 +1,12 @@
+[package]
+name = "aegis-device-protocol"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aegis-domain = { path = "../aegis-domain" }
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+uuid.workspace = true

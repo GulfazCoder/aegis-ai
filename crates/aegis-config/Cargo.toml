@@ -1,0 +1,8 @@
+[package]
+name = "aegis-config"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+dotenvy.workspace = true
+thiserror.workspace = true

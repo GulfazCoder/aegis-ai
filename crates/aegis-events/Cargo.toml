@@ -1,0 +1,10 @@
+[package]
+name = "aegis-events"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aegis-domain = { path = "../aegis-domain" }
+chrono.workspace = true
+serde.workspace = true
+uuid.workspace = true

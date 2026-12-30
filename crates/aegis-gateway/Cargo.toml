@@ -1,0 +1,24 @@
+[package]
+name = "aegis-gateway"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aegis-config = { path = "../aegis-config" }
+aegis-core = { path = "../aegis-core" }
+aegis-db = { path = "../aegis-db" }
+aegis-device-protocol = { path = "../aegis-device-protocol" }
+aegis-domain = { path = "../aegis-domain" }
+aegis-gemini = { path = "../aegis-gemini" }
+aegis-hermes = { path = "../aegis-hermes" }
+aegis-observability = { path = "../aegis-observability" }
+async-trait.workspace = true
+axum.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tower.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+uuid.workspace = true

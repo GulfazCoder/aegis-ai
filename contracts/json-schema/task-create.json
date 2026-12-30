@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aegis.local/contracts/task-create.v1.json",
+  "title": "Aegis Task Creation Request v1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "client_request_id", "message", "interaction_mode"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "client_request_id": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "message": { "type": "string", "minLength": 1, "maxLength": 16000 },
+    "target_device_id": { "type": ["string", "null"] },
+    "interaction_mode": { "type": "string", "enum": ["text", "voice"] },
+    "completion_call": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": { "type": "boolean" }
+      }
+    }
+  }
+}
